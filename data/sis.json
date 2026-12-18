@@ -1,0 +1,3179 @@
+{
+  "users": [
+    {
+      "id": "ADM-001",
+      "name": "System Administrator",
+      "role": "admin",
+      "department": "Computer Science",
+      "salt": "1b6b19969350e9142c597057c6d7f7dc",
+      "password_hash": "a245345ad74f0127b442567a1b3678d2ea3155eebfeded23891e9f79b8541018"
+    },
+    {
+      "id": "DOC-001",
+      "name": "Dr. Nadia Hassan",
+      "role": "doctor",
+      "department": "Computer Science",
+      "salt": "69ca4f2e6596c96bfc8787fb9762291b",
+      "password_hash": "66c8c2ec3f33bdc757988c6587006c8315d290b7b954d62acad9a9c792f6efa5"
+    },
+    {
+      "id": "DOC-002",
+      "name": "Dr. Karim Ali",
+      "role": "doctor",
+      "department": "Computer Science",
+      "salt": "c6f3f6404075da99547c023c43cd7008",
+      "password_hash": "3b121cddfb02808d59d173557059a610373465198c3d0fd8979e75b6fad4cc7e"
+    },
+    {
+      "id": "TA-001",
+      "name": "Mona Adel",
+      "role": "assistant",
+      "department": "Computer Science",
+      "salt": "4f778f0230ee3218d74cccab64f60856",
+      "password_hash": "95659642234ac3301ab9ddfaddf54e49a802f6734449928f281572c3f565f290"
+    },
+    {
+      "id": "TA-002",
+      "name": "Omar Hassan",
+      "role": "assistant",
+      "department": "Computer Science",
+      "salt": "48058356edacb6d0581dc53786b4a105",
+      "password_hash": "298722c871946b077b31d431b6619c3843997a1d12a46a1bd9a74567f4ec0f25"
+    },
+    {
+      "id": "TA-003",
+      "name": "Sara Ali",
+      "role": "assistant",
+      "department": "Computer Science",
+      "salt": "784b95904fe07bdd2d564ff9ddb014e1",
+      "password_hash": "84ad880198053107acc9080ec97a1ad3302641c9824be933c8337294be78410e"
+    },
+    {
+      "id": "TA-004",
+      "name": "Youssef Ahmed",
+      "role": "assistant",
+      "department": "Computer Science",
+      "salt": "f14e3773fd1b45ddd35ac3f5334469cb",
+      "password_hash": "35dfd191aece5c0b07112725274de9cd12e0d3842c7a33dccc0211941710ef1a"
+    },
+    {
+      "id": "230105001",
+      "name": "Ahmed Hassan",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "105116fb69a89099f8baab2e45b46734",
+      "password_hash": "37b2f7a21deaaa5a12ccec53da759ed1cbda046ed207528e38760a1a9087f28b"
+    },
+    {
+      "id": "230105002",
+      "name": "Mariam Hassan",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "c1e2863c1c1e0c1607c22072e74a9d03",
+      "password_hash": "6ed7cbe302ae711183cc8f95429446245c36023c6385dbe5a1104d714aceabf0"
+    },
+    {
+      "id": "230105003",
+      "name": "Omar Hassan",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "11a860c848ce85579dae2e53d40d8a9e",
+      "password_hash": "7d4d823504ccfaf5212bc132586c18b07fcb32bed1396d02d0b15566d17fadcd"
+    },
+    {
+      "id": "230105004",
+      "name": "Salma Hassan",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "f3b451ab62a6526e80a1dad4d7168dd7",
+      "password_hash": "186e6b0a73dd20eb2554497cfa897642f6014cf05b350d8a4f45b1fdac3f7110"
+    },
+    {
+      "id": "230105005",
+      "name": "Youssef Hassan",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "fe9a53a4b5c40aa395c3cf76879ad2a5",
+      "password_hash": "96eebccb494ee4a4bc7fa7aec12c840e4a4a197529a702cb14c9adcd02ee6876"
+    },
+    {
+      "id": "230105006",
+      "name": "Nour Hassan",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "4347b7c76c650d7f693b38215f9582f9",
+      "password_hash": "e80bb5344260cb31b8ae2d544b13c6861e97f1eb5c909960fa30db9dc552637e"
+    },
+    {
+      "id": "230105007",
+      "name": "Ali Hassan",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "fd3ede85d84bf5faa3fe6b9e0aaade53",
+      "password_hash": "b17cab57ea8e3ffbe78717f9e9a4975e62599486ca1c5c78e329ecbb8318f18c"
+    },
+    {
+      "id": "230105008",
+      "name": "Farah Hassan",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "ce93b7e03d521d40ab7ce3d592ddf243",
+      "password_hash": "afcb9b45bc7796b52508844e7ff63571358ca22a4adc8d0d7cc28fa75428586f"
+    },
+    {
+      "id": "230105009",
+      "name": "Mostafa Hassan",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "21de2f332f1db7421eb67a0ee7c41d2b",
+      "password_hash": "952a9c7f0789ab5b904a7775de2972db0a43fd74b6bb351552d2a02391129723"
+    },
+    {
+      "id": "230105010",
+      "name": "Hana Hassan",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "0184b7226ffbbd34e73fdd012057a2fa",
+      "password_hash": "3fbd1095c596fe4d35032543c2244a6ec39b9aa88513e4c5a946131e8803af39"
+    },
+    {
+      "id": "230105011",
+      "name": "Ahmed Adel",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "5666427f21dd06bdf7bc8af57d1a851f",
+      "password_hash": "0528cd661bee89e3ba76262ac92455dd0b26ce9ef4c9098ef48bd79e213baaf2"
+    },
+    {
+      "id": "230105012",
+      "name": "Mariam Adel",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "a5ea7fe396bb34d38137813917b1b680",
+      "password_hash": "d7b0a0c94aeae8180e130244ba20a7743c13424c2bc0402809dad9bf801d5e86"
+    },
+    {
+      "id": "230105013",
+      "name": "Omar Adel",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "7d6dd8b370628dc310370e7554930e13",
+      "password_hash": "331999bb24c5869d3772a2c1a4252edf07addb4d9853a8ed055069f303cce8c0"
+    },
+    {
+      "id": "230105014",
+      "name": "Salma Adel",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "6cb5b3707f3e57d843642f2233fca77c",
+      "password_hash": "c7593e1507678edd37160d9f53d42b82aa696ca18bfecd380d31628277dab08b"
+    },
+    {
+      "id": "230105015",
+      "name": "Youssef Adel",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "cb44194098a737a42e295b234e9196d4",
+      "password_hash": "7242e51f970d73ee7a98e9bcc06c940d209c7d8c907c1f4fc8a8baf6acebc761"
+    },
+    {
+      "id": "230105016",
+      "name": "Nour Adel",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "adae605ba3e1c5b51f3b6c9f97838467",
+      "password_hash": "40cb5e08ef3d7c28340bffdea8d9d20b33ed64a24d90674a45c39b937de9902b"
+    },
+    {
+      "id": "230105017",
+      "name": "Ali Adel",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "51f4a9df6f77d684a59230ab50504c56",
+      "password_hash": "acaabf72788a124e4e5c0c26264f22b2e3049dd28692ea664edc336b206d5bee"
+    },
+    {
+      "id": "230105018",
+      "name": "Farah Adel",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "693aa0ce6019423c68de65693c0085e4",
+      "password_hash": "98bfe2c7e809118393d13597c856886583f878d36ca288f1a5affb8ee479ecfd"
+    },
+    {
+      "id": "230105019",
+      "name": "Mostafa Adel",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "85b9f91449cdba1f5489dbe00ee6b572",
+      "password_hash": "effd06c668422b03fbfb0ae0c5b014c84655e66c75d3b6008b4f6cf9ee514b76"
+    },
+    {
+      "id": "230105020",
+      "name": "Hana Adel",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "3b527b20e51575c3d536a8c694324d93",
+      "password_hash": "6ecfe21da5127c037ff5479e27c7235c7316fb136e57ba54c62733e295da0a34"
+    },
+    {
+      "id": "230105021",
+      "name": "Ahmed Tarek",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "cfff0a21ef2dd4b5c9fb543b07830747",
+      "password_hash": "0107d0e4fa91f0a29811491605c32659081e85d924c10df4e303027f22bf5ec1"
+    },
+    {
+      "id": "230105022",
+      "name": "Mariam Tarek",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "2bc6630b27cdee0795af7695e9af7187",
+      "password_hash": "b1c79548629bac4494c69b8910fede58f2f406a6454efc2e50eae113059de735"
+    },
+    {
+      "id": "230105023",
+      "name": "Omar Tarek",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "f8b8307d176a59eb5d760241b1044b1f",
+      "password_hash": "5983d9b2fa61a466ebf158e4d772e303d3d1137deef68f3971fd5c2cfa08bdc3"
+    },
+    {
+      "id": "230105024",
+      "name": "Salma Tarek",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "0eb109a47758d560158a5ea219606cbe",
+      "password_hash": "04d5a802846af03b9e1dd517c911b5b698508336171764b3d4c32fc42495fea6"
+    },
+    {
+      "id": "230105025",
+      "name": "Youssef Tarek",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "408f921c10bb417b57f38d7243f0c6f2",
+      "password_hash": "7af030dae60fc4810b0632c6e99e9503cd47c0c6bca9befae8dc887039ca541d"
+    },
+    {
+      "id": "230105026",
+      "name": "Nour Tarek",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "7d73518194c18df85e4634299980a397",
+      "password_hash": "313d05d9d0fad925111114c23ac583a5b135fd5f9e88ff1af01553afe76f098a"
+    },
+    {
+      "id": "230105027",
+      "name": "Ali Tarek",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "51db73e38a2909d494fb39d2e91f04b2",
+      "password_hash": "4c7a3400858167c4542987d2005d2a8e179b899f84c9469e16d5b4920dace347"
+    },
+    {
+      "id": "230105028",
+      "name": "Farah Tarek",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "1a693e20a6e534fbc63124b8cb144cab",
+      "password_hash": "710db903f7edd904682fc58f72e9ca9006d47ef9ae19392b9353eca7884226b4"
+    },
+    {
+      "id": "230105029",
+      "name": "Mostafa Tarek",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "34ef418469598a56bade80dbfdd63acd",
+      "password_hash": "7c27ef13fe6e31609ac977e3f70b26fc1db767196033ea6b40807410070b3dac"
+    },
+    {
+      "id": "230105030",
+      "name": "Hana Tarek",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "6ea7db07258a9dcfbda6161e5e5e29e9",
+      "password_hash": "26be28a3a5c701e5cf41c0c26c00db0212f9022364afce63374bc4e6034f1205"
+    },
+    {
+      "id": "230105031",
+      "name": "Ahmed Khaled",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "16cb682a5b39268f264d3022a649aff0",
+      "password_hash": "b71a9375d6a73b89820f6d3d86c9532b4dbb3b0b996ed4dfc6cfe844620c0166"
+    },
+    {
+      "id": "230105032",
+      "name": "Mariam Khaled",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "ea12d96edf04345dbbe93dd163ce1529",
+      "password_hash": "045007ad754e1509cfa62ea32f0bce941995d8b9de373d634383e71dc2dfeafa"
+    },
+    {
+      "id": "230105033",
+      "name": "Omar Khaled",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "9cd45f8cbd90c07e6d823e3fea85cdbc",
+      "password_hash": "6943c54e469efe2ce477e51cabb10cbee1b6a4d69183f06707b480f27cffe46c"
+    },
+    {
+      "id": "230105034",
+      "name": "Salma Khaled",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "4ac15402d88ba5d0f89922a02c82ffd9",
+      "password_hash": "d4f1866160639801ed1abcc5b3f5f3d801748e673bbf91e36496830119c66367"
+    },
+    {
+      "id": "230105035",
+      "name": "Youssef Khaled",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "e309c1281b974fd2b40d31c9ce3d4d2b",
+      "password_hash": "f81a32bb86173d72cd1e38e62ccacdac4b35cb18516bba033986cc2cf96c9e24"
+    },
+    {
+      "id": "230105036",
+      "name": "Nour Khaled",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "d7f457a46bb5aadccb6681721a903202",
+      "password_hash": "04c1f9ee973a581ca3cece85d81ab977438c7bd529a612526b8e2f78861b7558"
+    },
+    {
+      "id": "230105037",
+      "name": "Ali Khaled",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "e00249786bb20eafdca5d70b5c197527",
+      "password_hash": "30d501534fbcac9c6ea8abe18ef1a9c464ddf77f206ed754e7a929e931746bc1"
+    },
+    {
+      "id": "230105038",
+      "name": "Farah Khaled",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "25439257d7556ff79b17fd9d829010e8",
+      "password_hash": "209deec66db22fd44c3d554ed94ab75833ed713a695b2523133e85855caec1b1"
+    },
+    {
+      "id": "230105039",
+      "name": "Mostafa Khaled",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "e566b25e5603e01abd36b8f201c66c58",
+      "password_hash": "4a3ca40e851e60f8b40883ba28b951966e66ef870aaa8bf9956a2e4a4d28eaa5"
+    },
+    {
+      "id": "230105040",
+      "name": "Hana Khaled",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "e5abd357d8a568ce11f8676198bce4b9",
+      "password_hash": "68a09a6d15c22286c6494358a162609c9bef6e5ce7a9ee3781722eaf8f3f4707"
+    },
+    {
+      "id": "230105041",
+      "name": "Ahmed Ibrahim",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "48797887b9512c06de4f905526c28b4d",
+      "password_hash": "dac1fe316ac73f32b3f968dd77c97d70a57cabaeade768e5bd9b38421362826f"
+    },
+    {
+      "id": "230105042",
+      "name": "Mariam Ibrahim",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "5fa168e48cf254d726751b1097f59c14",
+      "password_hash": "d84948fc48f61bec529acdc99439977ac8f24d3fffdbfd2ba3420467d9825c7c"
+    },
+    {
+      "id": "230105043",
+      "name": "Omar Ibrahim",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "814a23935979ccfcc577061cc65cb304",
+      "password_hash": "fc5eff0e1373b5919f1dd1fa0a9cb947284968217dfe907cc81d0cb2e0ff08dc"
+    },
+    {
+      "id": "230105044",
+      "name": "Salma Ibrahim",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "7e48895cab265b8a61ac9af334bba4b7",
+      "password_hash": "2e486f6e5f006f99fbd0cd25cbda48e03b42410c527d4739cbce5c6f47358fa8"
+    },
+    {
+      "id": "230105045",
+      "name": "Youssef Ibrahim",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "6f88d903ce4b54095bbf551240d021cb",
+      "password_hash": "3c4116d38cab7e1a63a530155fbbc7b386e789c5233273fb10b422faf078d3da"
+    },
+    {
+      "id": "230105046",
+      "name": "Nour Ibrahim",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "a63cee12ccc7f11b3a2df3f79409a2b9",
+      "password_hash": "c0065f35962776c725fa102767436aeaa999abce4105fee2a46ec3b569ed700a"
+    },
+    {
+      "id": "230105047",
+      "name": "Ali Ibrahim",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "5174ba2a77bf7b9dcb9a3704e589d04f",
+      "password_hash": "6e55ba4455a04ce0dfa209a30bebb1b3727f7bc4df248813acb8e4a7feec9aa6"
+    },
+    {
+      "id": "230105048",
+      "name": "Farah Ibrahim",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "8a4264d4d429a82e6831ba0b1eb1748e",
+      "password_hash": "ea7bea1447f9f77a0ad6d6490dd979606e83b0779ff2a5f0b713e42cd479dbd1"
+    },
+    {
+      "id": "230105049",
+      "name": "Mostafa Ibrahim",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "1fd0189ca9e5fc80a696d10e13747dc1",
+      "password_hash": "cf86741392fad3805a3cff82aeba2716ea71e3da765b8e43df7d7ee8cb28c22c"
+    },
+    {
+      "id": "230105050",
+      "name": "Hana Ibrahim",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "8810d2956dd8e32ad4679a9adc16dff4",
+      "password_hash": "32df292317cd1918d9741593571d805055cc3bb0aaad9d4ddd5ae5f6ed87b2be"
+    },
+    {
+      "id": "230105051",
+      "name": "Ahmed Mahmoud",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "559ade1d3170eb02cbe249d6e2c26784",
+      "password_hash": "068b6c8476ca808bf82d29247d12015a91fcc2b861e345ac6756666c1db915df"
+    },
+    {
+      "id": "230105052",
+      "name": "Mariam Mahmoud",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "f44b35dcc86fab6c5a57a297328b14fa",
+      "password_hash": "94f21634d5f288b12d63b7fb82b52f2e64089cff9d2f4b94c6d34445010b0364"
+    },
+    {
+      "id": "230105053",
+      "name": "Omar Mahmoud",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "2eb96af51a331ef6dea01f248c06e6cd",
+      "password_hash": "b10479291940de667665f60ea0f83e813f3a248f361b9f8cdc53a2088f73d54c"
+    },
+    {
+      "id": "230105054",
+      "name": "Salma Mahmoud",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "c98b9650e88bcf02248ef8021bae3311",
+      "password_hash": "d49b9265528e6f494150b3464afc0ae2cfcda5d9ffd66d6d0912f6db08d7f314"
+    },
+    {
+      "id": "230105055",
+      "name": "Youssef Mahmoud",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "e4767faef7277cf1e3326357263baa3c",
+      "password_hash": "720b7dfa27cf3d0bc0e9fb5213d5fc30a14f6a2ed4801886d8ee2050bace3eb6"
+    },
+    {
+      "id": "230105056",
+      "name": "Nour Mahmoud",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "4bdc68709901ea718596a0465065ee74",
+      "password_hash": "1b246f903c3b4746f37ec5f8437f03d1e2a5f3d081dfb458776ca4683e2c7edc"
+    },
+    {
+      "id": "230105057",
+      "name": "Ali Mahmoud",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "bdd2291518e15716850fe74ccc45c6c2",
+      "password_hash": "bddece71f046c228b233b638b875a6daf185ef9371fa1da9805999e05415f5f1"
+    },
+    {
+      "id": "230105058",
+      "name": "Farah Mahmoud",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "bdfe5de916500e61fe5d3047207c7fd1",
+      "password_hash": "2e5a24199142d5d0ea86af409f9e5c884b388e80d4d8784c793a399a743b0932"
+    },
+    {
+      "id": "230105059",
+      "name": "Mostafa Mahmoud",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "77b1029a5ce8eef968877cd1d937fd6c",
+      "password_hash": "e599b6b20d5975aedbc8c19b7ea5440c5ba7cce01c543062ab4bb15c3fc24d4c"
+    },
+    {
+      "id": "230105060",
+      "name": "Hana Mahmoud",
+      "role": "student",
+      "department": "Computer Science",
+      "salt": "4e0f5025c66199265fd89f64b54a706f",
+      "password_hash": "2b0b42efcbc8896d051b5bb2a5fd3ef96f536bb4d495696376a742d4445b27e8"
+    }
+  ],
+  "courses": [
+    {
+      "id": "CET111",
+      "name": "Introduction to Computer Programming",
+      "credits": 3,
+      "doctor_id": "DOC-001",
+      "assistants": [
+        "TA-001"
+      ],
+      "students": [
+        "230105001",
+        "230105002",
+        "230105003",
+        "230105004",
+        "230105005",
+        "230105006",
+        "230105007",
+        "230105008",
+        "230105009",
+        "230105010",
+        "230105011",
+        "230105012",
+        "230105013",
+        "230105014",
+        "230105015",
+        "230105016",
+        "230105017",
+        "230105018",
+        "230105019",
+        "230105020",
+        "230105021",
+        "230105022",
+        "230105023",
+        "230105024",
+        "230105025",
+        "230105026",
+        "230105027",
+        "230105028",
+        "230105029",
+        "230105030"
+      ]
+    },
+    {
+      "id": "MAT101",
+      "name": "Mathematics I",
+      "credits": 3,
+      "doctor_id": "DOC-001",
+      "assistants": [
+        "TA-002"
+      ],
+      "students": [
+        "230105001",
+        "230105002",
+        "230105003",
+        "230105004",
+        "230105005",
+        "230105006",
+        "230105007",
+        "230105008",
+        "230105009",
+        "230105010",
+        "230105011",
+        "230105012",
+        "230105013",
+        "230105014",
+        "230105015",
+        "230105016",
+        "230105017",
+        "230105018",
+        "230105019",
+        "230105020",
+        "230105021",
+        "230105022",
+        "230105023",
+        "230105024",
+        "230105025",
+        "230105026",
+        "230105027",
+        "230105028",
+        "230105029",
+        "230105030"
+      ]
+    },
+    {
+      "id": "CET112",
+      "name": "Computer Fundamentals",
+      "credits": 3,
+      "doctor_id": "DOC-001",
+      "assistants": [
+        "TA-003"
+      ],
+      "students": [
+        "230105001",
+        "230105002",
+        "230105003",
+        "230105004",
+        "230105005",
+        "230105006",
+        "230105007",
+        "230105008",
+        "230105009",
+        "230105010",
+        "230105011",
+        "230105012",
+        "230105013",
+        "230105014",
+        "230105015",
+        "230105016",
+        "230105017",
+        "230105018",
+        "230105019",
+        "230105020",
+        "230105021",
+        "230105022",
+        "230105023",
+        "230105024",
+        "230105025",
+        "230105026",
+        "230105027",
+        "230105028",
+        "230105029",
+        "230105030"
+      ]
+    },
+    {
+      "id": "ENG101",
+      "name": "Technical English",
+      "credits": 3,
+      "doctor_id": "DOC-002",
+      "assistants": [
+        "TA-004"
+      ],
+      "students": [
+        "230105031",
+        "230105032",
+        "230105033",
+        "230105034",
+        "230105035",
+        "230105036",
+        "230105037",
+        "230105038",
+        "230105039",
+        "230105040",
+        "230105041",
+        "230105042",
+        "230105043",
+        "230105044",
+        "230105045",
+        "230105046",
+        "230105047",
+        "230105048",
+        "230105049",
+        "230105050",
+        "230105051",
+        "230105052",
+        "230105053",
+        "230105054",
+        "230105055",
+        "230105056",
+        "230105057",
+        "230105058",
+        "230105059",
+        "230105060"
+      ]
+    },
+    {
+      "id": "CET113",
+      "name": "Digital Literacy",
+      "credits": 3,
+      "doctor_id": "DOC-002",
+      "assistants": [
+        "TA-001"
+      ],
+      "students": [
+        "230105031",
+        "230105032",
+        "230105033",
+        "230105034",
+        "230105035",
+        "230105036",
+        "230105037",
+        "230105038",
+        "230105039",
+        "230105040",
+        "230105041",
+        "230105042",
+        "230105043",
+        "230105044",
+        "230105045",
+        "230105046",
+        "230105047",
+        "230105048",
+        "230105049",
+        "230105050",
+        "230105051",
+        "230105052",
+        "230105053",
+        "230105054",
+        "230105055",
+        "230105056",
+        "230105057",
+        "230105058",
+        "230105059",
+        "230105060"
+      ]
+    }
+  ],
+  "schedule": [
+    {
+      "course_id": "CET111",
+      "owner_id": "DOC-001",
+      "type": "Lecture",
+      "day": "Sunday",
+      "time": "09:00",
+      "room": "A117"
+    },
+    {
+      "course_id": "CET111",
+      "owner_id": "TA-001",
+      "type": "Lab",
+      "day": "Sunday",
+      "time": "12:00",
+      "room": "A117"
+    },
+    {
+      "course_id": "MAT101",
+      "owner_id": "DOC-001",
+      "type": "Lecture",
+      "day": "Monday",
+      "time": "09:00",
+      "room": "A118"
+    },
+    {
+      "course_id": "MAT101",
+      "owner_id": "TA-002",
+      "type": "Lab",
+      "day": "Monday",
+      "time": "12:00",
+      "room": "A118"
+    },
+    {
+      "course_id": "CET112",
+      "owner_id": "DOC-001",
+      "type": "Lecture",
+      "day": "Tuesday",
+      "time": "09:00",
+      "room": "A119"
+    },
+    {
+      "course_id": "CET112",
+      "owner_id": "TA-003",
+      "type": "Lab",
+      "day": "Tuesday",
+      "time": "12:00",
+      "room": "A119"
+    },
+    {
+      "course_id": "ENG101",
+      "owner_id": "DOC-002",
+      "type": "Lecture",
+      "day": "Wednesday",
+      "time": "09:00",
+      "room": "A120"
+    },
+    {
+      "course_id": "ENG101",
+      "owner_id": "TA-004",
+      "type": "Lab",
+      "day": "Wednesday",
+      "time": "12:00",
+      "room": "A120"
+    },
+    {
+      "course_id": "CET113",
+      "owner_id": "DOC-002",
+      "type": "Lecture",
+      "day": "Thursday",
+      "time": "09:00",
+      "room": "A121"
+    },
+    {
+      "course_id": "CET113",
+      "owner_id": "TA-001",
+      "type": "Lab",
+      "day": "Thursday",
+      "time": "12:00",
+      "room": "A121"
+    }
+  ],
+  "grades": [
+    {
+      "id": "G-0-0",
+      "course_id": "CET111",
+      "student_id": "230105001",
+      "assessment": "Quiz 1",
+      "score": 12,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-1",
+      "course_id": "CET111",
+      "student_id": "230105002",
+      "assessment": "Quiz 1",
+      "score": 13,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-2",
+      "course_id": "CET111",
+      "student_id": "230105003",
+      "assessment": "Quiz 1",
+      "score": 14,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-3",
+      "course_id": "CET111",
+      "student_id": "230105004",
+      "assessment": "Quiz 1",
+      "score": 15,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-4",
+      "course_id": "CET111",
+      "student_id": "230105005",
+      "assessment": "Quiz 1",
+      "score": 16,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-5",
+      "course_id": "CET111",
+      "student_id": "230105006",
+      "assessment": "Quiz 1",
+      "score": 17,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-6",
+      "course_id": "CET111",
+      "student_id": "230105007",
+      "assessment": "Quiz 1",
+      "score": 18,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-7",
+      "course_id": "CET111",
+      "student_id": "230105008",
+      "assessment": "Quiz 1",
+      "score": 19,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-8",
+      "course_id": "CET111",
+      "student_id": "230105009",
+      "assessment": "Quiz 1",
+      "score": 20,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-9",
+      "course_id": "CET111",
+      "student_id": "230105010",
+      "assessment": "Quiz 1",
+      "score": 12,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-10",
+      "course_id": "CET111",
+      "student_id": "230105011",
+      "assessment": "Quiz 1",
+      "score": 13,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-11",
+      "course_id": "CET111",
+      "student_id": "230105012",
+      "assessment": "Quiz 1",
+      "score": 14,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-12",
+      "course_id": "CET111",
+      "student_id": "230105013",
+      "assessment": "Quiz 1",
+      "score": 15,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-13",
+      "course_id": "CET111",
+      "student_id": "230105014",
+      "assessment": "Quiz 1",
+      "score": 16,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-14",
+      "course_id": "CET111",
+      "student_id": "230105015",
+      "assessment": "Quiz 1",
+      "score": 17,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-15",
+      "course_id": "CET111",
+      "student_id": "230105016",
+      "assessment": "Quiz 1",
+      "score": 18,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-16",
+      "course_id": "CET111",
+      "student_id": "230105017",
+      "assessment": "Quiz 1",
+      "score": 19,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-17",
+      "course_id": "CET111",
+      "student_id": "230105018",
+      "assessment": "Quiz 1",
+      "score": 20,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-18",
+      "course_id": "CET111",
+      "student_id": "230105019",
+      "assessment": "Quiz 1",
+      "score": 12,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-19",
+      "course_id": "CET111",
+      "student_id": "230105020",
+      "assessment": "Quiz 1",
+      "score": 13,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-20",
+      "course_id": "CET111",
+      "student_id": "230105021",
+      "assessment": "Quiz 1",
+      "score": 14,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-21",
+      "course_id": "CET111",
+      "student_id": "230105022",
+      "assessment": "Quiz 1",
+      "score": 15,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-22",
+      "course_id": "CET111",
+      "student_id": "230105023",
+      "assessment": "Quiz 1",
+      "score": 16,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-23",
+      "course_id": "CET111",
+      "student_id": "230105024",
+      "assessment": "Quiz 1",
+      "score": 17,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-24",
+      "course_id": "CET111",
+      "student_id": "230105025",
+      "assessment": "Quiz 1",
+      "score": 18,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-25",
+      "course_id": "CET111",
+      "student_id": "230105026",
+      "assessment": "Quiz 1",
+      "score": 19,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-26",
+      "course_id": "CET111",
+      "student_id": "230105027",
+      "assessment": "Quiz 1",
+      "score": 20,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-27",
+      "course_id": "CET111",
+      "student_id": "230105028",
+      "assessment": "Quiz 1",
+      "score": 12,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-28",
+      "course_id": "CET111",
+      "student_id": "230105029",
+      "assessment": "Quiz 1",
+      "score": 13,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-0-29",
+      "course_id": "CET111",
+      "student_id": "230105030",
+      "assessment": "Quiz 1",
+      "score": 14,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-0",
+      "course_id": "MAT101",
+      "student_id": "230105001",
+      "assessment": "Quiz 1",
+      "score": 12,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-1",
+      "course_id": "MAT101",
+      "student_id": "230105002",
+      "assessment": "Quiz 1",
+      "score": 13,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-2",
+      "course_id": "MAT101",
+      "student_id": "230105003",
+      "assessment": "Quiz 1",
+      "score": 14,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-3",
+      "course_id": "MAT101",
+      "student_id": "230105004",
+      "assessment": "Quiz 1",
+      "score": 15,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-4",
+      "course_id": "MAT101",
+      "student_id": "230105005",
+      "assessment": "Quiz 1",
+      "score": 16,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-5",
+      "course_id": "MAT101",
+      "student_id": "230105006",
+      "assessment": "Quiz 1",
+      "score": 17,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-6",
+      "course_id": "MAT101",
+      "student_id": "230105007",
+      "assessment": "Quiz 1",
+      "score": 18,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-7",
+      "course_id": "MAT101",
+      "student_id": "230105008",
+      "assessment": "Quiz 1",
+      "score": 19,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-8",
+      "course_id": "MAT101",
+      "student_id": "230105009",
+      "assessment": "Quiz 1",
+      "score": 20,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-9",
+      "course_id": "MAT101",
+      "student_id": "230105010",
+      "assessment": "Quiz 1",
+      "score": 12,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-10",
+      "course_id": "MAT101",
+      "student_id": "230105011",
+      "assessment": "Quiz 1",
+      "score": 13,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-11",
+      "course_id": "MAT101",
+      "student_id": "230105012",
+      "assessment": "Quiz 1",
+      "score": 14,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-12",
+      "course_id": "MAT101",
+      "student_id": "230105013",
+      "assessment": "Quiz 1",
+      "score": 15,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-13",
+      "course_id": "MAT101",
+      "student_id": "230105014",
+      "assessment": "Quiz 1",
+      "score": 16,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-14",
+      "course_id": "MAT101",
+      "student_id": "230105015",
+      "assessment": "Quiz 1",
+      "score": 17,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-15",
+      "course_id": "MAT101",
+      "student_id": "230105016",
+      "assessment": "Quiz 1",
+      "score": 18,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-16",
+      "course_id": "MAT101",
+      "student_id": "230105017",
+      "assessment": "Quiz 1",
+      "score": 19,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-17",
+      "course_id": "MAT101",
+      "student_id": "230105018",
+      "assessment": "Quiz 1",
+      "score": 20,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-18",
+      "course_id": "MAT101",
+      "student_id": "230105019",
+      "assessment": "Quiz 1",
+      "score": 12,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-19",
+      "course_id": "MAT101",
+      "student_id": "230105020",
+      "assessment": "Quiz 1",
+      "score": 13,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-20",
+      "course_id": "MAT101",
+      "student_id": "230105021",
+      "assessment": "Quiz 1",
+      "score": 14,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-21",
+      "course_id": "MAT101",
+      "student_id": "230105022",
+      "assessment": "Quiz 1",
+      "score": 15,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-22",
+      "course_id": "MAT101",
+      "student_id": "230105023",
+      "assessment": "Quiz 1",
+      "score": 16,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-23",
+      "course_id": "MAT101",
+      "student_id": "230105024",
+      "assessment": "Quiz 1",
+      "score": 17,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-24",
+      "course_id": "MAT101",
+      "student_id": "230105025",
+      "assessment": "Quiz 1",
+      "score": 18,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-25",
+      "course_id": "MAT101",
+      "student_id": "230105026",
+      "assessment": "Quiz 1",
+      "score": 19,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-26",
+      "course_id": "MAT101",
+      "student_id": "230105027",
+      "assessment": "Quiz 1",
+      "score": 20,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-27",
+      "course_id": "MAT101",
+      "student_id": "230105028",
+      "assessment": "Quiz 1",
+      "score": 12,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-28",
+      "course_id": "MAT101",
+      "student_id": "230105029",
+      "assessment": "Quiz 1",
+      "score": 13,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-1-29",
+      "course_id": "MAT101",
+      "student_id": "230105030",
+      "assessment": "Quiz 1",
+      "score": 14,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-0",
+      "course_id": "CET112",
+      "student_id": "230105001",
+      "assessment": "Quiz 1",
+      "score": 12,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-1",
+      "course_id": "CET112",
+      "student_id": "230105002",
+      "assessment": "Quiz 1",
+      "score": 13,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-2",
+      "course_id": "CET112",
+      "student_id": "230105003",
+      "assessment": "Quiz 1",
+      "score": 14,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-3",
+      "course_id": "CET112",
+      "student_id": "230105004",
+      "assessment": "Quiz 1",
+      "score": 15,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-4",
+      "course_id": "CET112",
+      "student_id": "230105005",
+      "assessment": "Quiz 1",
+      "score": 16,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-5",
+      "course_id": "CET112",
+      "student_id": "230105006",
+      "assessment": "Quiz 1",
+      "score": 17,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-6",
+      "course_id": "CET112",
+      "student_id": "230105007",
+      "assessment": "Quiz 1",
+      "score": 18,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-7",
+      "course_id": "CET112",
+      "student_id": "230105008",
+      "assessment": "Quiz 1",
+      "score": 19,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-8",
+      "course_id": "CET112",
+      "student_id": "230105009",
+      "assessment": "Quiz 1",
+      "score": 20,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-9",
+      "course_id": "CET112",
+      "student_id": "230105010",
+      "assessment": "Quiz 1",
+      "score": 12,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-10",
+      "course_id": "CET112",
+      "student_id": "230105011",
+      "assessment": "Quiz 1",
+      "score": 13,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-11",
+      "course_id": "CET112",
+      "student_id": "230105012",
+      "assessment": "Quiz 1",
+      "score": 14,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-12",
+      "course_id": "CET112",
+      "student_id": "230105013",
+      "assessment": "Quiz 1",
+      "score": 15,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-13",
+      "course_id": "CET112",
+      "student_id": "230105014",
+      "assessment": "Quiz 1",
+      "score": 16,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-14",
+      "course_id": "CET112",
+      "student_id": "230105015",
+      "assessment": "Quiz 1",
+      "score": 17,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-15",
+      "course_id": "CET112",
+      "student_id": "230105016",
+      "assessment": "Quiz 1",
+      "score": 18,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-16",
+      "course_id": "CET112",
+      "student_id": "230105017",
+      "assessment": "Quiz 1",
+      "score": 19,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-17",
+      "course_id": "CET112",
+      "student_id": "230105018",
+      "assessment": "Quiz 1",
+      "score": 20,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-18",
+      "course_id": "CET112",
+      "student_id": "230105019",
+      "assessment": "Quiz 1",
+      "score": 12,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-19",
+      "course_id": "CET112",
+      "student_id": "230105020",
+      "assessment": "Quiz 1",
+      "score": 13,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-20",
+      "course_id": "CET112",
+      "student_id": "230105021",
+      "assessment": "Quiz 1",
+      "score": 14,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-21",
+      "course_id": "CET112",
+      "student_id": "230105022",
+      "assessment": "Quiz 1",
+      "score": 15,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-22",
+      "course_id": "CET112",
+      "student_id": "230105023",
+      "assessment": "Quiz 1",
+      "score": 16,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-23",
+      "course_id": "CET112",
+      "student_id": "230105024",
+      "assessment": "Quiz 1",
+      "score": 17,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-24",
+      "course_id": "CET112",
+      "student_id": "230105025",
+      "assessment": "Quiz 1",
+      "score": 18,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-25",
+      "course_id": "CET112",
+      "student_id": "230105026",
+      "assessment": "Quiz 1",
+      "score": 19,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-26",
+      "course_id": "CET112",
+      "student_id": "230105027",
+      "assessment": "Quiz 1",
+      "score": 20,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-27",
+      "course_id": "CET112",
+      "student_id": "230105028",
+      "assessment": "Quiz 1",
+      "score": 12,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-28",
+      "course_id": "CET112",
+      "student_id": "230105029",
+      "assessment": "Quiz 1",
+      "score": 13,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-2-29",
+      "course_id": "CET112",
+      "student_id": "230105030",
+      "assessment": "Quiz 1",
+      "score": 14,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-0",
+      "course_id": "ENG101",
+      "student_id": "230105031",
+      "assessment": "Quiz 1",
+      "score": 12,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-1",
+      "course_id": "ENG101",
+      "student_id": "230105032",
+      "assessment": "Quiz 1",
+      "score": 13,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-2",
+      "course_id": "ENG101",
+      "student_id": "230105033",
+      "assessment": "Quiz 1",
+      "score": 14,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-3",
+      "course_id": "ENG101",
+      "student_id": "230105034",
+      "assessment": "Quiz 1",
+      "score": 15,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-4",
+      "course_id": "ENG101",
+      "student_id": "230105035",
+      "assessment": "Quiz 1",
+      "score": 16,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-5",
+      "course_id": "ENG101",
+      "student_id": "230105036",
+      "assessment": "Quiz 1",
+      "score": 17,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-6",
+      "course_id": "ENG101",
+      "student_id": "230105037",
+      "assessment": "Quiz 1",
+      "score": 18,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-7",
+      "course_id": "ENG101",
+      "student_id": "230105038",
+      "assessment": "Quiz 1",
+      "score": 19,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-8",
+      "course_id": "ENG101",
+      "student_id": "230105039",
+      "assessment": "Quiz 1",
+      "score": 20,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-9",
+      "course_id": "ENG101",
+      "student_id": "230105040",
+      "assessment": "Quiz 1",
+      "score": 12,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-10",
+      "course_id": "ENG101",
+      "student_id": "230105041",
+      "assessment": "Quiz 1",
+      "score": 13,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-11",
+      "course_id": "ENG101",
+      "student_id": "230105042",
+      "assessment": "Quiz 1",
+      "score": 14,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-12",
+      "course_id": "ENG101",
+      "student_id": "230105043",
+      "assessment": "Quiz 1",
+      "score": 15,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-13",
+      "course_id": "ENG101",
+      "student_id": "230105044",
+      "assessment": "Quiz 1",
+      "score": 16,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-14",
+      "course_id": "ENG101",
+      "student_id": "230105045",
+      "assessment": "Quiz 1",
+      "score": 17,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-15",
+      "course_id": "ENG101",
+      "student_id": "230105046",
+      "assessment": "Quiz 1",
+      "score": 18,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-16",
+      "course_id": "ENG101",
+      "student_id": "230105047",
+      "assessment": "Quiz 1",
+      "score": 19,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-17",
+      "course_id": "ENG101",
+      "student_id": "230105048",
+      "assessment": "Quiz 1",
+      "score": 20,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-18",
+      "course_id": "ENG101",
+      "student_id": "230105049",
+      "assessment": "Quiz 1",
+      "score": 12,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-19",
+      "course_id": "ENG101",
+      "student_id": "230105050",
+      "assessment": "Quiz 1",
+      "score": 13,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-20",
+      "course_id": "ENG101",
+      "student_id": "230105051",
+      "assessment": "Quiz 1",
+      "score": 14,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-21",
+      "course_id": "ENG101",
+      "student_id": "230105052",
+      "assessment": "Quiz 1",
+      "score": 15,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-22",
+      "course_id": "ENG101",
+      "student_id": "230105053",
+      "assessment": "Quiz 1",
+      "score": 16,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-23",
+      "course_id": "ENG101",
+      "student_id": "230105054",
+      "assessment": "Quiz 1",
+      "score": 17,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-24",
+      "course_id": "ENG101",
+      "student_id": "230105055",
+      "assessment": "Quiz 1",
+      "score": 18,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-25",
+      "course_id": "ENG101",
+      "student_id": "230105056",
+      "assessment": "Quiz 1",
+      "score": 19,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-26",
+      "course_id": "ENG101",
+      "student_id": "230105057",
+      "assessment": "Quiz 1",
+      "score": 20,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-27",
+      "course_id": "ENG101",
+      "student_id": "230105058",
+      "assessment": "Quiz 1",
+      "score": 12,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-28",
+      "course_id": "ENG101",
+      "student_id": "230105059",
+      "assessment": "Quiz 1",
+      "score": 13,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-3-29",
+      "course_id": "ENG101",
+      "student_id": "230105060",
+      "assessment": "Quiz 1",
+      "score": 14,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-0",
+      "course_id": "CET113",
+      "student_id": "230105031",
+      "assessment": "Quiz 1",
+      "score": 12,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-1",
+      "course_id": "CET113",
+      "student_id": "230105032",
+      "assessment": "Quiz 1",
+      "score": 13,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-2",
+      "course_id": "CET113",
+      "student_id": "230105033",
+      "assessment": "Quiz 1",
+      "score": 14,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-3",
+      "course_id": "CET113",
+      "student_id": "230105034",
+      "assessment": "Quiz 1",
+      "score": 15,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-4",
+      "course_id": "CET113",
+      "student_id": "230105035",
+      "assessment": "Quiz 1",
+      "score": 16,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-5",
+      "course_id": "CET113",
+      "student_id": "230105036",
+      "assessment": "Quiz 1",
+      "score": 17,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-6",
+      "course_id": "CET113",
+      "student_id": "230105037",
+      "assessment": "Quiz 1",
+      "score": 18,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-7",
+      "course_id": "CET113",
+      "student_id": "230105038",
+      "assessment": "Quiz 1",
+      "score": 19,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-8",
+      "course_id": "CET113",
+      "student_id": "230105039",
+      "assessment": "Quiz 1",
+      "score": 20,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-9",
+      "course_id": "CET113",
+      "student_id": "230105040",
+      "assessment": "Quiz 1",
+      "score": 12,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-10",
+      "course_id": "CET113",
+      "student_id": "230105041",
+      "assessment": "Quiz 1",
+      "score": 13,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-11",
+      "course_id": "CET113",
+      "student_id": "230105042",
+      "assessment": "Quiz 1",
+      "score": 14,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-12",
+      "course_id": "CET113",
+      "student_id": "230105043",
+      "assessment": "Quiz 1",
+      "score": 15,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-13",
+      "course_id": "CET113",
+      "student_id": "230105044",
+      "assessment": "Quiz 1",
+      "score": 16,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-14",
+      "course_id": "CET113",
+      "student_id": "230105045",
+      "assessment": "Quiz 1",
+      "score": 17,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-15",
+      "course_id": "CET113",
+      "student_id": "230105046",
+      "assessment": "Quiz 1",
+      "score": 18,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-16",
+      "course_id": "CET113",
+      "student_id": "230105047",
+      "assessment": "Quiz 1",
+      "score": 19,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-17",
+      "course_id": "CET113",
+      "student_id": "230105048",
+      "assessment": "Quiz 1",
+      "score": 20,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-18",
+      "course_id": "CET113",
+      "student_id": "230105049",
+      "assessment": "Quiz 1",
+      "score": 12,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-19",
+      "course_id": "CET113",
+      "student_id": "230105050",
+      "assessment": "Quiz 1",
+      "score": 13,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-20",
+      "course_id": "CET113",
+      "student_id": "230105051",
+      "assessment": "Quiz 1",
+      "score": 14,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-21",
+      "course_id": "CET113",
+      "student_id": "230105052",
+      "assessment": "Quiz 1",
+      "score": 15,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-22",
+      "course_id": "CET113",
+      "student_id": "230105053",
+      "assessment": "Quiz 1",
+      "score": 16,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-23",
+      "course_id": "CET113",
+      "student_id": "230105054",
+      "assessment": "Quiz 1",
+      "score": 17,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-24",
+      "course_id": "CET113",
+      "student_id": "230105055",
+      "assessment": "Quiz 1",
+      "score": 18,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-25",
+      "course_id": "CET113",
+      "student_id": "230105056",
+      "assessment": "Quiz 1",
+      "score": 19,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-26",
+      "course_id": "CET113",
+      "student_id": "230105057",
+      "assessment": "Quiz 1",
+      "score": 20,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-27",
+      "course_id": "CET113",
+      "student_id": "230105058",
+      "assessment": "Quiz 1",
+      "score": 12,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-28",
+      "course_id": "CET113",
+      "student_id": "230105059",
+      "assessment": "Quiz 1",
+      "score": 13,
+      "maximum": 20,
+      "status": "Published"
+    },
+    {
+      "id": "G-4-29",
+      "course_id": "CET113",
+      "student_id": "230105060",
+      "assessment": "Quiz 1",
+      "score": 14,
+      "maximum": 20,
+      "status": "Published"
+    }
+  ],
+  "attendance": [
+    {
+      "course_id": "CET111",
+      "student_id": "230105001",
+      "date": "2026-12-13",
+      "status": "Absent"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105002",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105003",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105004",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105005",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105006",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105007",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105008",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105009",
+      "date": "2026-12-13",
+      "status": "Absent"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105010",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105011",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105012",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105013",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105014",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105015",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105016",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105017",
+      "date": "2026-12-13",
+      "status": "Absent"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105018",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105019",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105020",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105021",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105022",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105023",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105024",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105025",
+      "date": "2026-12-13",
+      "status": "Absent"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105026",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105027",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105028",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105029",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET111",
+      "student_id": "230105030",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105001",
+      "date": "2026-12-13",
+      "status": "Absent"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105002",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105003",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105004",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105005",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105006",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105007",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105008",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105009",
+      "date": "2026-12-13",
+      "status": "Absent"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105010",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105011",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105012",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105013",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105014",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105015",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105016",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105017",
+      "date": "2026-12-13",
+      "status": "Absent"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105018",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105019",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105020",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105021",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105022",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105023",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105024",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105025",
+      "date": "2026-12-13",
+      "status": "Absent"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105026",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105027",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105028",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105029",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "MAT101",
+      "student_id": "230105030",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105001",
+      "date": "2026-12-13",
+      "status": "Absent"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105002",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105003",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105004",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105005",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105006",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105007",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105008",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105009",
+      "date": "2026-12-13",
+      "status": "Absent"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105010",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105011",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105012",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105013",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105014",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105015",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105016",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105017",
+      "date": "2026-12-13",
+      "status": "Absent"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105018",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105019",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105020",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105021",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105022",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105023",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105024",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105025",
+      "date": "2026-12-13",
+      "status": "Absent"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105026",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105027",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105028",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105029",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET112",
+      "student_id": "230105030",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105031",
+      "date": "2026-12-13",
+      "status": "Absent"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105032",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105033",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105034",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105035",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105036",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105037",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105038",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105039",
+      "date": "2026-12-13",
+      "status": "Absent"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105040",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105041",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105042",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105043",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105044",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105045",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105046",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105047",
+      "date": "2026-12-13",
+      "status": "Absent"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105048",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105049",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105050",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105051",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105052",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105053",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105054",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105055",
+      "date": "2026-12-13",
+      "status": "Absent"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105056",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105057",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105058",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105059",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "ENG101",
+      "student_id": "230105060",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105031",
+      "date": "2026-12-13",
+      "status": "Absent"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105032",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105033",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105034",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105035",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105036",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105037",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105038",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105039",
+      "date": "2026-12-13",
+      "status": "Absent"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105040",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105041",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105042",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105043",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105044",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105045",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105046",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105047",
+      "date": "2026-12-13",
+      "status": "Absent"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105048",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105049",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105050",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105051",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105052",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105053",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105054",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105055",
+      "date": "2026-12-13",
+      "status": "Absent"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105056",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105057",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105058",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105059",
+      "date": "2026-12-13",
+      "status": "Present"
+    },
+    {
+      "course_id": "CET113",
+      "student_id": "230105060",
+      "date": "2026-12-13",
+      "status": "Present"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T-0",
+      "course_id": "CET111",
+      "assistant_id": "TA-001",
+      "title": "Review lab submissions",
+      "due": "2026-12-25",
+      "status": "Pending"
+    },
+    {
+      "id": "T-1",
+      "course_id": "MAT101",
+      "assistant_id": "TA-002",
+      "title": "Review lab submissions",
+      "due": "2026-12-25",
+      "status": "Pending"
+    },
+    {
+      "id": "T-2",
+      "course_id": "CET112",
+      "assistant_id": "TA-003",
+      "title": "Review lab submissions",
+      "due": "2026-12-25",
+      "status": "Pending"
+    },
+    {
+      "id": "T-3",
+      "course_id": "ENG101",
+      "assistant_id": "TA-004",
+      "title": "Review lab submissions",
+      "due": "2026-12-25",
+      "status": "Pending"
+    },
+    {
+      "id": "T-4",
+      "course_id": "CET113",
+      "assistant_id": "TA-001",
+      "title": "Review lab submissions",
+      "due": "2026-12-25",
+      "status": "Pending"
+    },
+    {
+      "id": "a52a7fb57fc4",
+      "course_id": "CET111",
+      "assistant_id": "TA-001",
+      "title": "Assigemnetn 1",
+      "due": "2026-12-18",
+      "status": "In progress"
+    }
+  ],
+  "announcements": [
+    {
+      "course_id": "CET111",
+      "title": "Welcome to CET111",
+      "message": "Review the course timetable and prepare for the next session."
+    },
+    {
+      "course_id": "MAT101",
+      "title": "Welcome to MAT101",
+      "message": "Review the course timetable and prepare for the next session."
+    },
+    {
+      "course_id": "CET112",
+      "title": "Welcome to CET112",
+      "message": "Review the course timetable and prepare for the next session."
+    },
+    {
+      "course_id": "ENG101",
+      "title": "Welcome to ENG101",
+      "message": "Review the course timetable and prepare for the next session."
+    },
+    {
+      "course_id": "CET113",
+      "title": "Welcome to CET113",
+      "message": "Review the course timetable and prepare for the next session."
+    },
+    {
+      "course_id": "CET111",
+      "title": "Quiz 1 review",
+      "message": "Please review all students marks"
+    }
+  ],
+  "logs": [
+    {
+      "time": "2026-12-18 15:54:00",
+      "event": "Academic operation saved"
+    },
+    {
+      "time": "2026-12-18 15:54:39",
+      "event": "Academic operation saved"
+    },
+    {
+      "time": "2026-12-18 15:55:45",
+      "event": "Academic operation saved"
+    }
+  ]
+}
